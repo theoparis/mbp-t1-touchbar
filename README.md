@@ -79,7 +79,9 @@ MobileGestalt, not input.
 ```bash
 git clone https://github.com/Seborider/mbp-t1-touchbar
 cd mbp-t1-touchbar
-sudo bash scripts/install.sh
+sudo dkms add $PWD/kernel
+sudo dkms build -m appletbdrm-t1 -v 1.0
+sudo dkms install -m appletbdrm-t1 -v 1.0
 ```
 
 This snapshots first, builds and installs the DKMS modules, patches and builds
